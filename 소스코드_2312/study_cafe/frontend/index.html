@@ -1,0 +1,23 @@
+<!doctype html>
+<!--
+  파일: index.html
+  역할: 브라우저가 처음 읽는 HTML 한 장입니다. (SPA: 페이지는 이것 하나뿐)
+        <div id="root"> 안에 React 가 화면 전체를 그려 넣고, 주소가 바뀌어도 이 파일은 다시 읽지 않습니다.
+        src/main.jsx 가 React 의 시작점입니다.
+-->
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>스터디카페 좌석 관리</title>
+    <!-- 한글 웹폰트 Pretendard -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css"
+    />
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,22 @@
+{
+  "//": "프론트엔드(React + Vite) 프로젝트 설정 파일. scripts: dev=개발 서버 실행(http://localhost:5173), build=배포용 빌드(dist 폴더), preview=빌드 결과 미리보기",
+  "name": "study-cafe-frontend",
+  "private": true,
+  "version": "1.0.0",
+  "description": "스터디카페 좌석 관리 시스템 - 웹 화면 (React)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.6"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "vite": "^8.3.8"
+  }
+}
